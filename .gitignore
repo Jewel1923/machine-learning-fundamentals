@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
+# files the notebooks generate when run
+new_data.csv
+digital_marketing_data.html
+my_report.html
+sample_data/test*.txt
+sample_data/counter_of_string.txt
+sample_data/write_read.txt
